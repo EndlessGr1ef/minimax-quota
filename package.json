@@ -1,0 +1,54 @@
+{
+  "name": "minimax-quota",
+  "displayName": "MiniMax Quota",
+  "description": "Monitor MiniMax Token Plan usage in VSCode status bar",
+  "version": "0.1.0",
+  "publisher": "EndlessGr1ef",
+  "repository": "https://github.com/EndlessGr1ef/minimax-quota",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "*"
+  ],
+  "contributes": {
+    "configuration": {
+      "title": "MiniMax Quota",
+      "properties": {
+        "minimax.tokenPlanApiKey": {
+          "type": "string",
+          "scope": "global",
+          "description": "MiniMax API Key for Token Plan (get from platform.minimaxi.com)"
+        },
+        "minimax.thresholdGreen": {
+          "type": "number",
+          "default": 50,
+          "scope": "global",
+          "description": "Green threshold percentage (above this = green)"
+        },
+        "minimax.thresholdYellow": {
+          "type": "number",
+          "default": 20,
+          "scope": "global",
+          "description": "Yellow threshold percentage (above this = yellow, at or below = red)"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "package": "vsce package",
+    "publish": "vsce publish"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.85.0",
+    "typescript": "^5.0.0",
+    "vsce": "^2.15.0"
+  }
+}
