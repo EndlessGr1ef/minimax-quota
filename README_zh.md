@@ -5,6 +5,8 @@
 
 在 VSCode 状态栏监控 MiniMax Token Plan 配额。
 
+![Demo](demo.png)
+
 ---
 
 ## 安装

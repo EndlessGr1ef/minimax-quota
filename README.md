@@ -5,6 +5,8 @@
 
 VSCode status bar extension for monitoring MiniMax Token Plan usage.
 
+![Demo](demo.png)
+
 ---
 
 ## Install
